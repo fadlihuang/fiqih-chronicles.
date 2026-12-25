@@ -1,0 +1,7 @@
+import { SectionHeading } from "@/components/section-heading";
+const projects = [
+  ["Automation Lab", "Automation & Engineering", "A place for automation experiments, process improvements, and system ideas.", "Coming soon"],
+  ["Code Playground", "Programming", "Small applications, scripts, and experiments built while learning.", "Coming soon"],
+  ["Visual Studies", "Graphic Design", "Selected visual explorations, layouts, and design experiments.", "Coming soon"]
+];
+export default function Projects() { return <main className="container-wide section-space"><SectionHeading kicker="My discoveries" title="Things I’ve made, tested, and learned." description="A curated collection of projects. Replace these starter entries with real work, screenshots, repositories, and outcomes."/><div className="grid gap-4 md:grid-cols-3">{projects.map(([title,cat,desc,status],i)=><article key={title} className="panel overflow-hidden"><div className="soft-grid flex aspect-[16/10] items-end bg-[#263C30] p-6"><span className="font-serif text-6xl text-[#D5B77A]/80">0{i+1}</span></div><div className="p-6"><p className="eyebrow">{cat}</p><h3 className="mt-3 font-serif text-2xl">{title}</h3><p className="muted mt-3 text-sm leading-6">{desc}</p><p className="mt-6 text-xs text-[#D5B77A]">{status}</p></div></article>)}</div></main>; }
